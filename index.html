@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Undangan Pernikahan A Irsyad & Teh Sanah</title>
+  <meta name="theme-color" content="#1c3530">
+  <meta name="description" content="Kami mengundang Anda di hari bahagia kami.">
+
+  <!-- Font: Cormorant Garamond (judul) + Jost (teks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- class "locked" mengunci scroll sampai undangan dibuka -->
+<body class="locked">
+
+  <!-- =====================================================
+       1. COVER / PEMBUKA
+       ===================================================== -->
+  <section id="cover" class="cover">
+    <div class="cover__bg"></div>
+    <div class="cover__frame" aria-hidden="true"></div>
+    <div class="cover__content">
+      <p class="cover__small">Undangan Pernikahan</p>
+      <h1 class="cover__names">Irsyad <span>&amp;</span> Sanah</h1>
+      <div class="orn" aria-hidden="true"></div>
+      <p class="cover__date">Minggu, 20 Desember 2026</p>
+
+      <div class="cover__guest">
+        <p>Kepada Yth.</p>
+        <strong id="guestName">Bapak/Ibu/Saudara/i</strong>
+      </div>
+
+      <button id="openBtn" class="btn btn--light" type="button">Buka Undangan</button>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       KONTEN UTAMA 
+       ===================================================== -->
+  <main id="main">
+
+    <!-- Navigasi kecil -->
+    <nav class="nav" aria-label="Navigasi">
+      <a href="#hero">Beranda</a>
+      <a href="#mempelai">Mempelai</a>
+      <a href="#acara">Acara</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#rsvp">Konfirmasi</a>
+    </nav>
+
+    <!-- =====================================================
+         2. HERO
+         ===================================================== -->
+    <section id="hero" class="hero">
+      <img class="hero__img" src="images/hero.jpg" alt="Foto Irsyad dan Sanah">
+      <div class="hero__overlay"></div>
+      <div class="hero__text">
+        <p>Kami akan menikah</p>
+        <h2>Irsyad <span class="amp">&amp;</span> Sanah</h2>
+        <p class="hero__date"><span>20 . 12 . 2026</span></p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         3. AYAT / KATA PEMBUKA
+         ===================================================== -->
+    <section class="section section--narrow center">
+      <div class="orn" aria-hidden="true"></div>
+      <div class="ayat">
+        <img src="images/ayat.jpg" alt="Surah Ar-Rum ayat 21 dalam tulisan Arab">
+      </div>
+      <p class="quote">
+        "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu
+        pasangan dari jenismu sendiri, agar kamu merasa tenteram kepadanya,
+        dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang
+        demikian itu terdapat tanda-tanda bagi kaum yang berpikir."
+      </p>
+      <p class="quote__src">QS. Ar-Rum: 21</p>
+
+      <div class="tafsir">
+        <h3>Tafsir Wajiz</h3>
+        <p>Dan di antara tanda-tanda kebesaran-Nya ialah bahwa Dia telah menciptakan pasangan-pasangan untukmu, laki-laki dengan perempuan dan sebaliknya, dari jenismu sendiri agar kamu cenderung dan mempunyai rasa cinta kepadanya dan merasa tenteram bersamanya setelah disatukan dalam ikatan pernikahan; dan sebagai wujud rahmat-Nya, Dia menjadikan di antaramu potensi untuk memiliki rasa kasih dan sayang kepada pasangannya sehingga keduanya harus saling membantu untuk mewujudkannya demi terbentuknya bangunan rumah tangga yang kukuh.</p>
+        <p>Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda kebesaran Allah bagi kaum yang berpikir bahwa tumbuhnya rasa cinta adalah anugerah Allah yang harus dijaga dan ditujukan ke arah yang benar dan melalui cara-cara yang benar pula.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         4. MEMPELAI
+         ===================================================== -->
+    <section id="mempelai" class="section">
+      <h2 class="title">Mempelai</h2>
+
+      <div class="couple">
+        <!-- Mempelai pria -->
+        <article class="person">
+          <div class="person__frame"><img src="images/pria.jpg" alt="Foto Irsyad"></div>
+          <h3>Irsyad Munajah</h3>
+        </article>
+
+        <span class="couple__and">&amp;</span>
+
+        <!-- Mempelai wanita -->
+        <article class="person">
+          <div class="person__frame"><img src="images/wanita.jpg" alt="Foto Sanah"></div>
+          <h3>Siti Nurhasanah</h3>
+        </article>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         5. ACARA + HITUNG MUNDUR
+         ===================================================== -->
+    <section id="acara" class="section section--dark center">
+      <h2 class="title title--light">Hari Bahagia Kami</h2>
+
+      <!-- Hitung mundur diisi oleh script.js -->
+      <div class="countdown" id="countdown" aria-live="off">
+        <div><b id="cdDays">0</b><span>Hari</span></div>
+        <div><b id="cdHours">0</b><span>Jam</span></div>
+        <div><b id="cdMinutes">0</b><span>Menit</span></div>
+        <div><b id="cdSeconds">0</b><span>Detik</span></div>
+      </div>
+
+      <div class="events">
+        <article class="event">
+          <h3>Akad Nikah</h3>
+          <p class="event__time">Minggu, 20 Desember 2026<br>11.00 WIB - selesai</p>
+          <p>Kp. Cinta Sari RT 001/RW 004<br>Desa Kertamulya, Kec. Pedes, Kab. Karawang</p>
+        </article>
+        <article class="event">
+          <h3>Resepsi</h3>
+          <p class="event__time">Minggu, 20 Desember 2026<br>11.00 WIB - selesai</p>
+          <p>Kp. Cinta Sari RT 001/RW 004<br>Desa Kertamulya, Kec. Pedes, Kab. Karawang</p>
+        </article>
+      </div>
+
+      <!-- Link Google Maps lokasi acara -->
+      <a class="btn btn--light" href="https://goo.gl/maps/fzaenkbgrrFP8VAm8?g_st=aw" target="_blank" rel="noopener">Lihat Lokasi di Peta</a>
+    </section>
+
+    <!-- =====================================================
+         6. GALERI FOTO
+         Klik foto untuk memperbesar (lightbox di script.js)
+         ===================================================== -->
+    <section id="galeri" class="section">
+      <h2 class="title">Galeri Kami</h2>
+
+      <div class="gallery" id="gallery">
+        <figure><img src="images/galeri-1.jpg" alt="Galeri foto 1" loading="lazy"></figure>
+        <figure><img src="images/galeri-2.jpg" alt="Galeri foto 2" loading="lazy"></figure>
+        <figure><img src="images/galeri-3.jpg" alt="Galeri foto 3" loading="lazy"></figure>
+        <figure class="g-full"><img src="images/galeri-5.jpg" alt="Galeri foto 5" loading="lazy"></figure>
+        <figure class="g-half"><img src="images/galeri-4.jpg" alt="Galeri foto 4" loading="lazy"></figure>
+        <figure class="g-half"><img src="images/galeri-6.jpg" alt="Galeri foto 6" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         7. RSVP / KONFIRMASI KEHADIRAN
+         Dikirim lewat WhatsApp (nomor diatur di script.js)
+         ===================================================== -->
+    <section id="rsvp" class="section section--narrow">
+      <h2 class="title">Konfirmasi Kehadiran</h2>
+
+      <form id="rsvpForm" class="form">
+        <label for="fName">Nama</label>
+        <input id="fName" type="text" required placeholder="Nama lengkap">
+
+        <label for="fStatus">Kehadiran</label>
+        <select id="fStatus" required>
+          <option value="Hadir">Insya Allah hadir</option>
+          <option value="Tidak hadir">Maaf, tidak bisa hadir</option>
+        </select>
+
+        <label for="fMsg">Ucapan &amp; doa</label>
+        <textarea id="fMsg" rows="4" placeholder="Tulis ucapan untuk kedua mempelai"></textarea>
+
+        <button class="btn btn--dark" type="submit">Kirim lewat WhatsApp</button>
+      </form>
+    </section>
+
+    <!-- =====================================================
+         8. FOOTER
+         Ucapan terima kasih, hak cipta,
+         lalu kredit web developer di paling bawah
+         ===================================================== -->
+    <footer class="footer">
+
+      <!-- Ucapan terima kasih -->
+      <div class="footer__thanks">
+        <p>Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+        <h2>Irsyad <span class="amp">&amp;</span> Sanah</h2>
+      </div>
+
+      <p class="footer__copy">&copy; <span id="year">2026</span> Irsyad &amp; Sanah.</p>
+
+      <!-- Kredit web developer (GANTI nama & username sosial media di sini) -->
+      <div class="dev">
+        <p class="dev__text">
+          Website oleh <strong>Agung Fajrin</strong>
+          <span>Aggfrin Web Developer &middot; Hubungi saya</span>
+        </p>
+
+        <ul class="dev__social">
+          <!-- Instagram -->
+          <li>
+            <a href="https://instagram.com/username_kamu" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>
+            </a>
+          </li>
+          <!-- Facebook -->
+          <li>
+            <a href="https://facebook.com/username.kamu" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8a1 1 0 0 1 1-1z"/></svg>
+            </a>
+          </li>
+          <!-- GitHub -->
+          <li>
+            <a href="https://github.com/username-kamu" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- =====================================================
+       LIGHTBOX (pop-up foto galeri)
+       ===================================================== -->
+  <div id="lightbox" class="lightbox" hidden>
+    <button id="lbClose" class="lightbox__close" type="button" aria-label="Tutup">&times;</button>
+    <button id="lbPrev" class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Foto sebelumnya">&#8249;</button>
+    <img id="lbImg" src="" alt="">
+    <button id="lbNext" class="lightbox__nav lightbox__nav--next" type="button" aria-label="Foto berikutnya">&#8250;</button>
+  </div>
+
+  <!-- =====================================================
+       MUSIK LATAR
+       Taruh file lagu di folder audio/ dengan nama pernikahan-kita.mp3
+       ===================================================== -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="audio/pernikahan-kita.mp3" type="audio/mpeg">
+  </audio>
+  <button id="musicBtn" class="music" type="button" aria-label="Putar atau jeda musik" aria-pressed="false">
+    <svg class="music__on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg>
+    <svg class="music__off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path d="M3 3l18 18"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
